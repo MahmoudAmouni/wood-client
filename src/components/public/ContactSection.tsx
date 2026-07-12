@@ -1,11 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { Reveal } from "@/components/ui/Reveal";
 
-// Figma "Any Questions?" — a contact form beside a decorative wood slab.
-// This is a public marketing form: it validates and shows a success state
-// locally (there is no public message endpoint in the API).
+// Figma "Any questions?" — a name/phone/question form beside a decorative
+// wood-log photo. Public marketing form: validates and shows a success state
+// locally since there is no public message endpoint in the API.
 export function ContactSection() {
   const [sent, setSent] = useState(false);
 
@@ -15,15 +16,12 @@ export function ContactSection() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
         <div>
           <Reveal>
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-terracotta-400">
-              Get in touch
-            </span>
-            <h2 className="mt-4 font-display text-3xl font-semibold uppercase tracking-tight text-sand-50 sm:text-4xl">
+            <h2 className="font-display text-3xl font-semibold uppercase tracking-tight text-sand-50 sm:text-4xl">
               Any questions?
             </h2>
             <p className="mt-4 max-w-md text-sand-400">
-              Tell us about your space or the piece you have in mind. We&apos;ll get back to you
-              within two working days.
+              Write to us and we will be sure to answer all your questions and give you a
+              comprehensive consultation.
             </p>
           </Reveal>
 
@@ -50,43 +48,47 @@ export function ContactSection() {
                   required
                   type="text"
                   placeholder="Your name"
-                  className="w-full rounded-2xl border border-sand-200/15 bg-espresso-850/70 px-5 py-3 text-sand-100 placeholder:text-sand-500 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
+                  className="w-full rounded-full border border-sand-200/25 bg-transparent px-5 py-3 text-sand-100 placeholder:text-sand-400/70 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
                 />
                 <input
                   required
-                  type="email"
-                  placeholder="Email address"
-                  className="w-full rounded-2xl border border-sand-200/15 bg-espresso-850/70 px-5 py-3 text-sand-100 placeholder:text-sand-500 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
+                  type="tel"
+                  placeholder="Your telephone number"
+                  className="w-full rounded-full border border-sand-200/25 bg-transparent px-5 py-3 text-sand-100 placeholder:text-sand-400/70 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
                 />
                 <textarea
                   required
                   rows={4}
-                  placeholder="Tell us about your project"
-                  className="w-full resize-none rounded-2xl border border-sand-200/15 bg-espresso-850/70 px-5 py-3 text-sand-100 placeholder:text-sand-500 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
+                  placeholder="Your question"
+                  className="w-full resize-none rounded-3xl border border-sand-200/25 bg-transparent px-5 py-3 text-sand-100 placeholder:text-sand-400/70 outline-none transition focus:border-terracotta-400/60 focus:ring-2 focus:ring-terracotta-400/20"
                 />
                 <button
                   type="submit"
                   className="inline-flex items-center gap-2 rounded-full bg-terracotta-500 px-7 py-3 text-sm font-semibold text-espresso-950 transition hover:-translate-y-0.5 hover:bg-terracotta-400"
                 >
-                  Send message
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                  Send
                 </button>
               </form>
             )}
           </Reveal>
         </div>
 
-        {/* Decorative wood slab */}
         <Reveal delay={100}>
-          <div className="relative mx-auto hidden h-80 w-full max-w-sm lg:block" aria-hidden="true">
+          <div className="relative mx-auto hidden h-80 w-full max-w-sm lg:block">
             <div
-              className="absolute inset-0 rounded-[3rem] rounded-tr-[6rem] bg-gradient-to-br from-espresso-600 via-espresso-700 to-espresso-850 shadow-2xl"
+              className="absolute bottom-0 right-0 h-64 w-64 overflow-hidden rounded-3xl shadow-2xl"
               style={{ animation: "var(--animate-float-slow)" }}
             >
-              <div className="timber-grain absolute inset-0 rounded-[inherit] opacity-60" />
-              <div className="absolute inset-6 rounded-[2.5rem] border border-terracotta-400/20" />
+              <Image
+                src="/figma/wood-log-decoration.png"
+                alt=""
+                fill
+                sizes="256px"
+                className="object-contain"
+              />
             </div>
             <div
+              aria-hidden="true"
               className="absolute -left-6 top-10 h-20 w-20 rounded-full bg-terracotta-500/20 blur-2xl"
               style={{ animation: "var(--animate-glow)" }}
             />

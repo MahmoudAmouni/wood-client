@@ -15,9 +15,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Wood & Co — Timeless furniture, crafted to last",
+  title: "BIO CWT — Solid Wood Products",
   description:
-    "Sustainably sourced hardwood, handcrafted into furniture and finishes built for generations.",
+    "We manufacture solid wood products according to individual drawings, in our own workshop.",
 };
 
 export default function RootLayout({
