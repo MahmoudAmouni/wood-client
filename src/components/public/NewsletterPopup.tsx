@@ -64,30 +64,31 @@ export function NewsletterPopup() {
       }}
     >
       <div
-        className="relative w-full max-w-md overflow-hidden rounded-2xl border border-border-subtle bg-cream-50 shadow-2xl"
+        className="panel-espresso relative w-full max-w-md overflow-hidden rounded-2xl border border-terracotta-400/15 shadow-2xl"
         style={{ animation: "var(--animate-scale-in)" }}
       >
-        <div className="h-24 bg-gradient-to-br from-wood-700 via-wood-600 to-ember-500 wood-grain" />
+        <div className="timber-grain h-24 bg-gradient-to-br from-espresso-600 via-espresso-700 to-terracotta-600" />
         <button
           type="button"
           aria-label="Close"
           onClick={dismiss}
-          className="absolute right-3 top-3 rounded-full bg-cream-50/90 p-1.5 text-ink-900 shadow hover:bg-cream-50"
+          className="absolute right-3 top-3 rounded-full bg-espresso-950/70 p-1.5 text-sand-100 shadow hover:bg-espresso-950"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M6 6l12 12M6 18L18 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </button>
         <div className="p-6">
-          <h2 className="font-display text-xl font-semibold text-wood-800">
+          <h2 className="font-display text-xl font-semibold text-sand-50">
             Join the workshop list
           </h2>
-          <p className="mt-1 text-sm text-ink-600">
+          <p className="mt-1 text-sm text-sand-400">
             Once-a-month notes on new pieces, restoration tips, and studio openings. No spam — ever.
           </p>
           <form onSubmit={submit} className="mt-4 flex flex-col gap-3">
             <Input
               label=""
+              tone="light"
               type="email"
               autoComplete="email"
               placeholder="you@example.com"
@@ -100,7 +101,7 @@ export function NewsletterPopup() {
               <button
                 type="button"
                 onClick={dismiss}
-                className="text-xs text-ink-400 hover:text-ink-600"
+                className="text-xs text-sand-500 hover:text-sand-200"
               >
                 Not right now
               </button>
