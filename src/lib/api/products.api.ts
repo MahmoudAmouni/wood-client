@@ -3,13 +3,13 @@ import type { CreateProductInput, Product, UpdateProductInput } from "@/lib/type
 
 export function list(): Promise<Product[]> {
   return httpClient<Product[]>("/products", {
-    next: { revalidate: 60 },
+    cache: "no-store",
   });
 }
 
 export function get(id: string): Promise<Product> {
   return httpClient<Product>(`/products/${id}`, {
-    next: { revalidate: 60 },
+    cache: "no-store",
   });
 }
 

@@ -9,11 +9,11 @@ import type {
   UpdateTextSectionInput,
 } from "@/lib/types";
 
-// revalidate: 60 trades up-to-60s-stale homepage content for shared caching, instead
-// of cache: 'no-store' which would hit the DB on every request but always be fresh.
+// no-store keeps edits from the dashboard visible immediately; adding a
+// cache would require wiring revalidateTag into every mutation hook.
 export function get(): Promise<Homepage> {
   return httpClient<Homepage>("/homepage", {
-    next: { revalidate: 60 },
+    cache: "no-store",
   });
 }
 
