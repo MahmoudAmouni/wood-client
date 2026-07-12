@@ -1,4 +1,5 @@
 import { Banners } from "@/components/public/Banners";
+import { ContactSection } from "@/components/public/ContactSection";
 import { Footer } from "@/components/public/Footer";
 import { Header } from "@/components/public/Header";
 import { Hero } from "@/components/public/Hero";
@@ -18,17 +19,18 @@ export default async function HomePage() {
   ]);
 
   return (
-    <>
+    <div className="bg-espresso-950">
       <Header />
       <main className="flex-1">
-        <Hero hero={homepage.hero} />
-        <Banners banners={homepage.banners} />
+        <Hero hero={homepage.hero} products={products} />
         <ServicesSection services={services} />
         <ProductsSection products={products} />
+        <Banners banners={homepage.banners} />
         <TextSections sections={homepage.textSections} />
+        <ContactSection />
       </main>
       <Footer />
       <NewsletterPopup />
-    </>
+    </div>
   );
 }

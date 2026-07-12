@@ -26,35 +26,35 @@ export default function LoginPage() {
   }, [state.status, router]);
 
   return (
-    <main className="relative flex min-h-screen flex-1 items-center justify-center overflow-hidden bg-cream-50 px-4">
+    <main className="relative flex min-h-screen flex-1 items-center justify-center overflow-hidden bg-espresso-950 px-4">
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-br from-cream-50 via-cream-100/60 to-wood-50 paper-grain"
+        className="absolute inset-0 timber-grain opacity-70"
       />
       <div
         aria-hidden="true"
-        className="absolute -left-32 -top-32 h-96 w-96 rounded-full bg-ember-500/10 blur-3xl"
+        className="absolute -left-32 -top-32 h-96 w-96 rounded-full bg-terracotta-500/15 blur-3xl"
         style={{ animation: "var(--animate-float)" }}
       />
       <div
         aria-hidden="true"
-        className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full bg-wood-300/20 blur-3xl"
+        className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full bg-espresso-600/40 blur-3xl"
         style={{ animation: "var(--animate-float)", animationDelay: "1.2s" }}
       />
 
       <div
-        className="relative w-full max-w-md rounded-2xl border border-border-subtle bg-cream-50/95 p-8 shadow-2xl backdrop-blur"
+        className="panel-espresso relative w-full max-w-md rounded-3xl border border-terracotta-400/15 p-8 shadow-2xl"
         style={{ animation: "var(--animate-scale-in)" }}
       >
-        <Logo size="lg" href={null} />
-        <h1 className="mt-6 font-display text-2xl font-semibold text-wood-800">
+        <Logo variant="light" size="lg" href={null} />
+        <h1 className="mt-6 font-display text-2xl font-semibold text-sand-50">
           Welcome back
         </h1>
-        <p className="mt-1 text-sm text-ink-600">Sign in to manage the site content.</p>
+        <p className="mt-1 text-sm text-sand-400">Sign in to manage the site content.</p>
 
         {state.status === "error" && (
           <div
-            className="mt-4 flex items-start gap-2 rounded-md border border-error-500/30 bg-error-500/10 px-3 py-2 text-sm text-error-500"
+            className="mt-4 flex items-start gap-2 rounded-md border border-error-500/40 bg-error-500/15 px-3 py-2 text-sm text-terracotta-300"
             style={{ animation: "var(--animate-fade-in-down)" }}
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="mt-0.5 shrink-0">
@@ -68,6 +68,7 @@ export default function LoginPage() {
         <form className="mt-6 flex flex-col gap-4" onSubmit={handleSubmit((data) => login(data))}>
           <Input
             label="Email"
+            tone="light"
             type="email"
             autoComplete="email"
             error={errors.email?.message}
@@ -78,6 +79,7 @@ export default function LoginPage() {
           />
           <Input
             label="Password"
+            tone="light"
             type="password"
             autoComplete="current-password"
             error={errors.password?.message}
@@ -96,10 +98,10 @@ export default function LoginPage() {
           </Button>
         </form>
 
-        <p className="mt-6 text-center text-xs text-ink-400">
+        <p className="mt-6 text-center text-xs text-sand-500">
           Protected area — CMS access only. Return to
           {" "}
-          <a href="/" className="text-wood-700 hover:text-ember-600">the site</a>.
+          <a href="/" className="text-terracotta-300 hover:text-terracotta-400">the site</a>.
         </p>
       </div>
     </main>

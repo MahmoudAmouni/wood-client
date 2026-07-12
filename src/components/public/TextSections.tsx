@@ -5,28 +5,40 @@ interface TextSectionsProps {
   sections: TextSection[];
 }
 
+// Figma "About Us" — a warm brown panel with the studio story, floating over
+// the espresso page.
 export function TextSections({ sections }: TextSectionsProps) {
   if (sections.length === 0) {
     return null;
   }
 
   return (
-    <section id="about" className="relative bg-cream-50 py-20">
-      <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        {sections.map((section, index) => (
-          <Reveal key={section.id} delay={index * 120}>
-            <div className="mb-12 last:mb-0">
-              <span
-                className="mx-auto block h-px w-16 bg-wood-300"
-                aria-hidden="true"
-              />
-              <h2 className="mt-6 font-display text-2xl font-semibold text-wood-800 sm:text-3xl">
-                {section.title}
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-ink-600">{section.body}</p>
+    <section id="about" className="relative bg-espresso-950 pb-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <Reveal>
+          <div className="panel-espresso relative overflow-hidden rounded-[2.5rem] border border-terracotta-400/15 px-6 py-14 shadow-2xl sm:px-14">
+            <div
+              aria-hidden="true"
+              className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-terracotta-500/15 blur-3xl"
+              style={{ animation: "var(--animate-glow)" }}
+            />
+            <div className="relative mx-auto max-w-3xl text-center">
+              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-terracotta-300">
+                About us
+              </span>
+              {sections.map((section, index) => (
+                <div key={section.id} className={index === 0 ? "mt-4" : "mt-10"}>
+                  <h2 className="font-display text-2xl font-semibold uppercase tracking-tight text-sand-50 sm:text-3xl">
+                    {section.title}
+                  </h2>
+                  <p className="mt-4 text-base leading-relaxed text-sand-200/80">
+                    {section.body}
+                  </p>
+                </div>
+              ))}
             </div>
-          </Reveal>
-        ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

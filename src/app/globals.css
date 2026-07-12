@@ -27,6 +27,24 @@
   --color-success-500: #3f7d4a;
   --color-error-500: #b3402f;
 
+  /* Dark "solid wood" theme (public site) — espresso + terracotta + sand. */
+  --color-espresso-950: #120a06;
+  --color-espresso-900: #1a0f08;
+  --color-espresso-850: #211610;
+  --color-espresso-800: #2a1a11;
+  --color-espresso-700: #3a2417;
+  --color-espresso-600: #4b301f;
+
+  --color-terracotta-300: #edb095;
+  --color-terracotta-400: #e59679;
+  --color-terracotta-500: #d97a56;
+  --color-terracotta-600: #c15f3d;
+
+  --color-sand-50: #f6efe4;
+  --color-sand-200: #e3d4bf;
+  --color-sand-400: #b9a488;
+  --color-sand-500: #97846b;
+
   --background: var(--color-cream-50);
   --foreground: var(--color-ink-900);
 }
@@ -58,6 +76,23 @@
   --color-success-500: var(--color-success-500);
   --color-error-500: var(--color-error-500);
 
+  --color-espresso-950: var(--color-espresso-950);
+  --color-espresso-900: var(--color-espresso-900);
+  --color-espresso-850: var(--color-espresso-850);
+  --color-espresso-800: var(--color-espresso-800);
+  --color-espresso-700: var(--color-espresso-700);
+  --color-espresso-600: var(--color-espresso-600);
+
+  --color-terracotta-300: var(--color-terracotta-300);
+  --color-terracotta-400: var(--color-terracotta-400);
+  --color-terracotta-500: var(--color-terracotta-500);
+  --color-terracotta-600: var(--color-terracotta-600);
+
+  --color-sand-50: var(--color-sand-50);
+  --color-sand-200: var(--color-sand-200);
+  --color-sand-400: var(--color-sand-400);
+  --color-sand-500: var(--color-sand-500);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
@@ -71,7 +106,11 @@
   --animate-slide-in-right: slide-in-right 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-shimmer: shimmer 1.6s linear infinite;
   --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 9s ease-in-out infinite;
   --animate-spin-slow: spin 3s linear infinite;
+  --animate-drift: drift 14s ease-in-out infinite;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-glow: glow 5s ease-in-out infinite;
 }
 
 body {
@@ -135,6 +174,38 @@ body {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
 }
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(6px, -10px) rotate(1.5deg); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.85; }
+}
+
+/* Warm timber grain glow used behind dark sections. */
+.timber-grain {
+  background-image:
+    repeating-linear-gradient(
+      92deg,
+      rgba(229, 150, 121, 0.05) 0px,
+      rgba(229, 150, 121, 0.05) 1px,
+      transparent 1px,
+      transparent 7px
+    ),
+    radial-gradient(120% 120% at 50% 0%, rgba(74, 47, 30, 0.55), transparent 60%);
+}
+
+/* Frosted panel used for the dark hero/about blocks. */
+.panel-espresso {
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(229, 150, 121, 0.12), transparent 55%),
+    var(--color-espresso-700);
+}
 
 .skeleton {
   background: linear-gradient(
@@ -146,6 +217,17 @@ body {
   background-size: 800px 100%;
   animation: shimmer 1.6s linear infinite;
   border-radius: 0.5rem;
+}
+
+.skeleton-dark {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 150, 121, 0.05) 0%,
+    rgba(229, 150, 121, 0.14) 50%,
+    rgba(229, 150, 121, 0.05) 100%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.6s linear infinite;
 }
 
 /* Respect prefers-reduced-motion for anyone who's opted out of motion. */
