@@ -3,7 +3,7 @@ import type { CreateServiceInput, Service, UpdateServiceInput } from "@/lib/type
 
 export function list(): Promise<Service[]> {
   return httpClient<Service[]>("/services", {
-    next: { revalidate: 60 },
+    cache: "no-store",
   });
 }
 
