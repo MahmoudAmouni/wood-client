@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import { Logo } from "@/components/ui/Logo";
 
 const NAV_LINKS = [
-  { href: "#services", label: "The Wood" },
-  { href: "#products", label: "Our House" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/prices", label: "Prices for services" },
+  { href: "/about", label: "About us" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Header() {
@@ -47,15 +47,6 @@ export function Header() {
             </a>
           ))}
         </nav>
-
-        <div className="hidden md:block">
-          <a
-            href="#contact"
-            className="inline-flex items-center rounded-full bg-terracotta-500 px-5 py-2 text-sm font-semibold text-espresso-950 shadow-sm transition hover:-translate-y-0.5 hover:bg-terracotta-400"
-          >
-            Get a quote
-          </a>
-        </div>
 
         <button
           type="button"

@@ -42,6 +42,16 @@ const NAV_ITEMS: NavItem[] = [
       </svg>
     ),
   },
+  {
+    href: "/dashboard/price-list",
+    label: "Price List",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" className={iconClass}>
+        <path d="M4 4h16v16H4V4Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+        <path d="M4 10h16M10 10v10" stroke="currentColor" strokeWidth="1.6" />
+      </svg>
+    ),
+  },
 ];
 
 export function Sidebar() {
@@ -76,7 +86,7 @@ export function Sidebar() {
         })}
       </div>
       <div className="border-t border-border-subtle p-4 text-xs text-ink-400">
-        <p className="font-medium text-ink-600">Wood &amp; Co CMS</p>
+        <p className="font-medium text-ink-600">BIO CWT CMS</p>
         <p className="mt-0.5">v1.0 · Studio build</p>
       </div>
     </nav>
