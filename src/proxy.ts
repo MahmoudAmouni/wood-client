@@ -1,17 +1,13 @@
 import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
-import { REFRESH_TOKEN_COOKIE_NAME } from "@/lib/auth/constants";
 
-export function proxy(request: NextRequest) {
-  const hasSession = request.cookies.has(REFRESH_TOKEN_COOKIE_NAME);
-
-  if (!hasSession) {
-    return NextResponse.redirect(new URL("/login", request.url));
-  }
-
+// The refresh cookie is set by the backend on its own origin (Railway), so
+// this middleware cannot see it from the frontend origin (Netlify). The
+// dashboard layout handles the auth check client-side by calling
+// /auth/refresh with credentials, which does read the cross-origin cookie.
+export function proxy() {
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ["/dashboard/:path*"],
+  matcher: [],
 };
