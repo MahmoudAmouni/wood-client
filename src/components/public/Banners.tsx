@@ -18,7 +18,7 @@ export function Banners({ banners }: BannersProps) {
   const lead = activeBanners[0];
 
   return (
-    <section className="relative bg-espresso-950 py-24">
+    <section className="relative bg-charcoal-950 py-24">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <Reveal>
           <h2 className="mb-12 text-center font-display text-3xl font-semibold uppercase tracking-tight text-sand-50 sm:text-4xl">
@@ -49,7 +49,7 @@ export function Banners({ banners }: BannersProps) {
             </ul>
             <a
               href="#contact"
-              className="mt-9 inline-flex items-center gap-2 rounded-full bg-terracotta-500 px-7 py-3 text-sm font-semibold text-espresso-950 transition hover:-translate-y-0.5 hover:bg-terracotta-400"
+              className="mt-9 inline-flex items-center gap-2 rounded-full bg-steel-500 px-7 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-steel-600"
             >
               Receive a consultation
             </a>

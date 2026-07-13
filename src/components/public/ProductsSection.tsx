@@ -32,7 +32,7 @@ export function ProductsSection({ products }: ProductsSectionProps) {
   }
 
   return (
-    <section id="products" className="relative bg-espresso-900 py-24">
+    <section id="products" className="relative bg-charcoal-950 py-24">
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
           <h2 className="text-center font-display text-3xl font-semibold uppercase tracking-tight text-sand-50 sm:text-4xl">
@@ -72,7 +72,7 @@ export function ProductsSection({ products }: ProductsSectionProps) {
                   type="button"
                   onClick={() => go(-1)}
                   aria-label="Previous"
-                  className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200/20 bg-espresso-950/60 text-sand-100 backdrop-blur transition hover:border-terracotta-400 hover:text-terracotta-300"
+                  className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200/20 bg-charcoal-950/60 text-sand-100 backdrop-blur transition hover:border-steel-400 hover:text-steel-300"
                 >
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                 </button>
@@ -80,7 +80,7 @@ export function ProductsSection({ products }: ProductsSectionProps) {
                   type="button"
                   onClick={() => go(1)}
                   aria-label="Next"
-                  className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200/20 bg-espresso-950/60 text-sand-100 backdrop-blur transition hover:border-terracotta-400 hover:text-terracotta-300"
+                  className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-sand-200/20 bg-charcoal-950/60 text-sand-100 backdrop-blur transition hover:border-steel-400 hover:text-steel-300"
                 >
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                 </button>
@@ -94,7 +94,7 @@ export function ProductsSection({ products }: ProductsSectionProps) {
                       aria-label={`Slide ${index + 1}`}
                       className={`h-2 w-2 rounded-full border transition-all duration-300 ${
                         index === active
-                          ? "border-terracotta-400 bg-transparent ring-2 ring-terracotta-400/40"
+                          ? "border-steel-400 bg-transparent ring-2 ring-steel-400/40"
                           : "border-sand-200/30 bg-sand-200/10 hover:border-sand-200/60"
                       }`}
                     />

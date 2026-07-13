@@ -4,7 +4,7 @@ import { Logo } from "@/components/ui/Logo";
 // or extra columns in the original design.
 export function Footer() {
   return (
-    <footer className="border-t border-sand-200/10 bg-espresso-950">
+    <footer className="border-t border-sand-200/10 bg-espresso-900">
       <div className="mx-auto flex max-w-6xl flex-col items-start gap-6 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <Logo variant="light" size="sm" />
 

@@ -17,13 +17,13 @@ export function TextSections({ sections }: TextSectionsProps) {
   const [lead, ...rest] = about.body.split(" - ");
 
   return (
-    <section id="about" className="relative bg-espresso-950 pb-24">
+    <section id="about" className="relative bg-charcoal-950 pb-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
-          <div className="panel-espresso relative overflow-hidden rounded-[2.5rem] border border-terracotta-400/15 p-8 shadow-2xl sm:p-14">
+          <div className="panel-espresso relative overflow-hidden rounded-[2.5rem] border border-steel-400/15 p-8 shadow-2xl sm:p-14">
             <div
               aria-hidden="true"
-              className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-terracotta-500/15 blur-3xl"
+              className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-steel-500/15 blur-3xl"
               style={{ animation: "var(--animate-glow)" }}
             />
             <div className="relative grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
