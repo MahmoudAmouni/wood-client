@@ -19,7 +19,7 @@ function parseTraits(description: string): { pros: string[]; con: string | null 
 
 export function ServicesSection({ services }: ServicesSectionProps) {
   return (
-    <section id="services" className="relative bg-espresso-950 py-24">
+    <section id="services" className="relative bg-charcoal-950 py-24">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 timber-grain opacity-60" />
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>

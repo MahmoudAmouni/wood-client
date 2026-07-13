@@ -4,7 +4,7 @@ import { NewsletterPopup } from "@/components/public/NewsletterPopup";
 
 export default function PublicLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex min-h-screen flex-col bg-espresso-950">
+    <div className="flex min-h-screen flex-col bg-charcoal-950">
       <Header />
       <main className="flex-1">{children}</main>
       <Footer />

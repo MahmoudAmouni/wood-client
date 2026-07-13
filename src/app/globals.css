@@ -27,13 +27,23 @@
   --color-success-500: #3f7d4a;
   --color-error-500: #b3402f;
 
-  /* Dark "solid wood" theme (public site) — espresso + terracotta + sand. */
+  /* Dark "solid wood" theme (public site) — matches the Figma file exactly:
+     neutral charcoal page background, dark-brown espresso card panels,
+     a muted slate-blue accent for CTAs/active states, and terracotta
+     reserved for the price-table highlight column only. */
   --color-espresso-950: #120a06;
   --color-espresso-900: #1a0f08;
   --color-espresso-850: #211610;
   --color-espresso-800: #2a1a11;
   --color-espresso-700: #3a2417;
   --color-espresso-600: #4b301f;
+
+  --color-charcoal-950: #201f21;
+
+  --color-steel-300: #a9bccf;
+  --color-steel-400: #8ea3c4;
+  --color-steel-500: #7b93b8;
+  --color-steel-600: #64789a;
 
   --color-terracotta-300: #edb095;
   --color-terracotta-400: #e59679;
@@ -44,6 +54,8 @@
   --color-sand-200: #e3d4bf;
   --color-sand-400: #b9a488;
   --color-sand-500: #97846b;
+
+  --color-mist-50: #dedede;
 
   --background: var(--color-cream-50);
   --foreground: var(--color-ink-900);
@@ -83,6 +95,13 @@
   --color-espresso-700: var(--color-espresso-700);
   --color-espresso-600: var(--color-espresso-600);
 
+  --color-charcoal-950: var(--color-charcoal-950);
+
+  --color-steel-300: var(--color-steel-300);
+  --color-steel-400: var(--color-steel-400);
+  --color-steel-500: var(--color-steel-500);
+  --color-steel-600: var(--color-steel-600);
+
   --color-terracotta-300: var(--color-terracotta-300);
   --color-terracotta-400: var(--color-terracotta-400);
   --color-terracotta-500: var(--color-terracotta-500);
@@ -92,6 +111,8 @@
   --color-sand-200: var(--color-sand-200);
   --color-sand-400: var(--color-sand-400);
   --color-sand-500: var(--color-sand-500);
+
+  --color-mist-50: var(--color-mist-50);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -204,7 +225,7 @@ body {
 .panel-espresso {
   background:
     radial-gradient(120% 140% at 100% 0%, rgba(229, 150, 121, 0.12), transparent 55%),
-    var(--color-espresso-700);
+    var(--color-espresso-900);
 }
 
 .skeleton {

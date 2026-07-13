@@ -11,14 +11,14 @@ interface HeroProps {
 export function Hero({ hero }: HeroProps) {
   if (!hero) {
     return (
-      <section className="flex h-[60vh] items-center justify-center bg-espresso-900 text-center text-sand-400">
+      <section className="flex h-[60vh] items-center justify-center bg-charcoal-950 text-center text-sand-400">
         Hero content coming soon.
       </section>
     );
   }
 
   return (
-    <section className="relative overflow-hidden bg-espresso-950 px-4 pb-16 pt-10 sm:px-6">
+    <section className="relative overflow-hidden bg-charcoal-950 px-4 pb-16 pt-10 sm:px-6">
       <Image
         src={hero.imageUrl}
         alt=""
@@ -31,12 +31,12 @@ export function Hero({ hero }: HeroProps) {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-espresso-950/60 via-espresso-950/80 to-espresso-950"
+        className="absolute inset-0 bg-gradient-to-b from-charcoal-950/60 via-charcoal-950/80 to-charcoal-950"
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-[1.05fr_0.95fr]">
         <div
-          className="panel-espresso relative overflow-hidden rounded-[2rem] border border-terracotta-400/15 p-8 shadow-2xl sm:p-12"
+          className="panel-espresso relative overflow-hidden rounded-[2rem] border border-steel-400/15 p-8 shadow-2xl sm:p-12"
           style={{ animation: "var(--animate-fade-in-up)" }}
         >
           <h1 className="font-display text-4xl font-semibold uppercase leading-[1.05] tracking-tight text-sand-50 sm:text-5xl md:text-6xl">
@@ -56,7 +56,7 @@ export function Hero({ hero }: HeroProps) {
           <div className="mt-8">
             <Link
               href={hero.ctaLink}
-              className="inline-flex items-center gap-2 rounded-full bg-terracotta-500 px-8 py-3 text-sm font-semibold text-espresso-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-terracotta-400 hover:shadow-terracotta-500/30"
+              className="inline-flex items-center gap-2 rounded-full bg-steel-500 px-8 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-steel-600 hover:shadow-steel-500/30"
             >
               {hero.ctaText}
             </Link>
@@ -83,7 +83,7 @@ export function Hero({ hero }: HeroProps) {
             <Image src="/figma/hero-card-3.jpg" alt="" fill sizes="160px" className="object-cover" />
           </div>
           <div
-            className="absolute -right-6 top-40 h-24 w-24 rounded-full bg-terracotta-500/20 blur-2xl"
+            className="absolute -right-6 top-40 h-24 w-24 rounded-full bg-steel-500/20 blur-2xl"
             style={{ animation: "var(--animate-glow)" }}
           />
         </div>

@@ -6,7 +6,7 @@ export const metadata = { title: "Contact — BIO CWT" };
 // here (the form lives on every other page via ContactSection).
 export default function ContactPage() {
   return (
-    <section className="relative overflow-hidden bg-espresso-950 py-24">
+    <section className="relative overflow-hidden bg-charcoal-950 py-24">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 timber-grain opacity-50" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
         <div>

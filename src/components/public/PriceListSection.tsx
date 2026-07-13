@@ -40,7 +40,7 @@ export function PriceListSection({ items }: PriceListSectionProps) {
   }
 
   return (
-    <section id="prices" className="relative bg-espresso-950 py-24">
+    <section id="prices" className="relative bg-charcoal-950 py-24">
       <div className="relative mx-auto max-w-4xl px-4 sm:px-6">
         <Reveal>
           <h1 className="text-center font-display text-3xl font-semibold uppercase tracking-tight text-sand-50 sm:text-4xl">
@@ -52,7 +52,7 @@ export function PriceListSection({ items }: PriceListSectionProps) {
           {pages[page]?.map(([category, rows]) => (
             <Reveal key={category}>
               <div className="grid gap-4 sm:grid-cols-2">
-                <div className="overflow-hidden rounded-2xl bg-sand-50 text-espresso-950">
+                <div className="overflow-hidden rounded-2xl bg-mist-50 text-espresso-950">
                   <table className="w-full text-left text-sm">
                     <thead>
                       <tr className="text-xs uppercase tracking-wide text-espresso-700">
@@ -75,7 +75,7 @@ export function PriceListSection({ items }: PriceListSectionProps) {
                   </table>
                 </div>
 
-                <div className="overflow-hidden rounded-2xl bg-sand-50 text-espresso-950">
+                <div className="overflow-hidden rounded-2xl bg-mist-50 text-espresso-950">
                   <table className="w-full text-left text-sm">
                     <thead>
                       <tr className="text-xs uppercase tracking-wide text-espresso-700">
@@ -112,7 +112,7 @@ export function PriceListSection({ items }: PriceListSectionProps) {
                 aria-label={`Page ${index + 1}`}
                 className={`h-2 w-2 rounded-full border transition-all duration-300 ${
                   index === page
-                    ? "border-terracotta-400 ring-2 ring-terracotta-400/40"
+                    ? "border-steel-400 ring-2 ring-steel-400/40"
                     : "border-sand-200/30 bg-sand-200/10 hover:border-sand-200/60"
                 }`}
               />

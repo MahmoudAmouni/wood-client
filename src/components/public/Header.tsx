@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Logo } from "@/components/ui/Logo";
 
@@ -11,6 +12,7 @@ const NAV_LINKS = [
 ];
 
 export function Header() {
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -25,8 +27,8 @@ export function Header() {
     <header
       className={`sticky top-0 z-40 border-b transition-all duration-300 ${
         isScrolled
-          ? "border-terracotta-400/10 bg-espresso-950/90 shadow-lg shadow-black/30 backdrop-blur"
-          : "border-transparent bg-espresso-950/40 backdrop-blur-sm"
+          ? "border-steel-400/10 bg-espresso-900/90 shadow-lg shadow-black/30 backdrop-blur"
+          : "border-transparent bg-espresso-900/40 backdrop-blur-sm"
       }`}
     >
       <div
@@ -37,15 +39,20 @@ export function Header() {
         <Logo variant="light" size={isScrolled ? "sm" : "md"} />
 
         <nav className="hidden gap-8 text-sm font-medium text-sand-200/80 md:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="relative transition-colors hover:text-terracotta-300 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-terracotta-400 after:transition-all after:duration-300 hover:after:w-full"
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) => {
+            const isActive = pathname === link.href;
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                className={`relative transition-colors hover:text-steel-300 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:bg-steel-400 after:transition-all after:duration-300 hover:after:w-full ${
+                  isActive ? "text-steel-300 after:w-full" : "after:w-0"
+                }`}
+              >
+                {link.label}
+              </a>
+            );
+          })}
         </nav>
 
         <button
@@ -66,7 +73,7 @@ export function Header() {
 
       {isMenuOpen && (
         <nav
-          className="flex flex-col gap-1 border-t border-sand-200/10 bg-espresso-950/95 px-4 py-3 text-sm font-medium text-sand-200/80 md:hidden"
+          className="flex flex-col gap-1 border-t border-sand-200/10 bg-espresso-900/95 px-4 py-3 text-sm font-medium text-sand-200/80 md:hidden"
           style={{ animation: "var(--animate-fade-in-down)" }}
         >
           {NAV_LINKS.map((link) => (
@@ -74,7 +81,9 @@ export function Header() {
               key={link.href}
               href={link.href}
               onClick={() => setIsMenuOpen(false)}
-              className="rounded-md px-2 py-2 hover:bg-espresso-800 hover:text-terracotta-300"
+              className={`rounded-md px-2 py-2 hover:bg-espresso-800 hover:text-steel-300 ${
+                pathname === link.href ? "text-steel-300" : ""
+              }`}
             >
               {link.label}
             </a>
